@@ -1,0 +1,5 @@
+{
+  "name": "AI Professional Writer Studio",
+  "description": "A sophisticated platform to create and manage custom writing models based on specific frameworks and sample styles. Uses Gemini AI to generate high-quality, structured articles.",
+  "requestFramePermissions": []
+}
